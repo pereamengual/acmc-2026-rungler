@@ -112,6 +112,9 @@ h4 { font-family: var(--title); font-size: 17px; font-weight: 400; line-height: 
 h3 { font-weight: 400; }
 .reasons strong, .credits strong { font-weight: 600; }
 .stages p { max-width: 760px; margin: 0; color: var(--soft); font-size: 15px; }
+.ideas p + p { margin-top: 10px; }
+.ideas strong { color: var(--strong); font-weight: 600; }
+.ideas-hook { margin: 0 0 26px; }
 .test-panel { padding: 28px; border: 1px solid var(--line); min-width: 0; }
 .panel-label { display: block; margin-bottom: 22px; color: var(--muted); font: 12px/1.5 var(--title); }
 button { width: 100%; font-size: 14px; padding: 12px 18px; }
